@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/meeting-scheduler/static/css/main.66e895e6.css",
+    "main.js": "/meeting-scheduler/static/js/main.a246b482.js",
+    "index.html": "/meeting-scheduler/index.html",
+    "main.66e895e6.css.map": "/meeting-scheduler/static/css/main.66e895e6.css.map",
+    "main.a246b482.js.map": "/meeting-scheduler/static/js/main.a246b482.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.66e895e6.css",
+    "static/js/main.a246b482.js"
+  ]
+}
